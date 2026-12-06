@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postulate a Diamond Academy</title>
+<meta name="description" content="Postulate para la próxima camada de Diamond Academy: primeros pasos en e-commerce y dropshipping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: exclusivo, sereno, seguro. IDEA: una postulación a algo valioso, como el estuche de una joya.
+   PICTURE: un diamante facetado que brilla. COLOUR: tinta profunda, hielo y plata, un acento brillante.
+   TYPE: Marcellus para títulos, Manrope para texto. LAYOUT: una columna tranquila, una pregunta por pantalla. */
+:root{--bg:#0c0d14;--card:#151726;--ink:#f1f4fa;--mute:#a3abc2;--line:#2a2e45;--ice:#9fe8ff;--ice2:#dff8ff;--err:#ff8a8a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1d2240 0%,var(--bg) 60%);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+button,input,select,textarea{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto;padding:28px 20px 40px;min-height:100%;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:10px;font-family:Marcellus,serif;font-size:18px;letter-spacing:.02em}
+.brand svg{width:26px;height:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border:0;border-radius:999px;background:linear-gradient(135deg,var(--ice2),var(--ice));color:#0c0d14;font-weight:700;font-size:17px;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.opt:focus-visible,.ghost:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.ghost{background:none;border:0;color:var(--mute);min-height:44px;padding:0 6px;cursor:pointer;font-weight:600}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22 24 10h16l10 12-18 32z" fill="#9fe8ff"/><path d="M14 22h36L32 54z" fill="#5fc6e6"/><path d="M24 10 32 22 40 10z" fill="#dff8ff"/></svg>
+    Diamond Academy
+  </div>
+
+  <!-- Portada -->
+  <style>
+  .hero{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:28px 0}
+  .gem{width:min(240px,62vw);margin:0 auto;filter:drop-shadow(0 18px 40px rgba(159,232,255,.25))}
+  .gem .shine{animation:shine 3.6s ease-in-out infinite;transform-origin:center}
+  @keyframes shine{0%,100%{opacity:.15}50%{opacity:.9}}
+  .hero h1{font-size:clamp(34px,8vw,48px);text-align:center}
+  .hero p{margin:0;color:var(--mute);text-align:center;font-size:17px}
+  .perks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .perks li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(21,23,38,.7)}
+  .perks svg{flex:none;width:20px;height:20px;margin-top:2px}
+  .start{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .start small{color:var(--mute)}
+  </style>
+  <div id="intro">
+  <section class="hero">
+    <svg class="gem" viewBox="0 0 240 200" role="img" aria-label="Diamante">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbff"/><stop offset="1" stop-color="#7fd6f0"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fcbe8"/><stop offset="1" stop-color="#2d6f8e"/></linearGradient>
+      </defs>
+      <ellipse cx="120" cy="190" rx="70" ry="7" fill="#000" opacity=".35"/>
+      <path d="M40 66 78 22h84l38 44-80 116z" fill="url(#g2)"/>
+      <path d="M40 66h160L120 182z" fill="url(#g2)"/>
+      <path d="M78 22 98 66 120 22zM120 22l22 44 20-44z" fill="url(#g1)"/>
+      <path d="M40 66 78 22 98 66zM200 66 162 22 142 66z" fill="#bdeffc"/>
+      <path d="M98 66h44l-22 116z" fill="#9fe2f5"/>
+      <path d="M40 66h58l22 116zM200 66h-58l-22 116z" fill="#4fa9c9" opacity=".8"/>
+      <path class="shine" d="M150 30l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+    </svg>
+    <h1>Postulate a Diamond Academy</h1>
+    <p>Una formación para dar tus primeros pasos en el e-commerce, con acompañamiento real. Revisamos cada postulación y te contactamos.</p>
+    <ul class="perks">
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="#9fe8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aprendés paso a paso, en orden y sin perderte.</span></li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="#9fe8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Trabajás con productos y logística ya resueltos.</span></li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="#9fe8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Comunidad privada para compartir ideas y resultados.</span></li>
+    </ul>
+    <div class="start">
+      <button class="btn go" id="go" type="button">Empezar postulación</button>
+      <small>Te lleva 2 minutos · <a href="#historia" class="link">o conocé mi historia primero ↓</a></small>
+    </div>
+  </section>
+
+  <!-- Mi historia -->
+  <style>
+  .link{color:var(--ice);text-underline-offset:3px}
+  .story{padding:36px 0 10px;scroll-margin-top:16px}
+  .story h2{font-size:clamp(30px,7.5vw,42px)}
+  .by{display:flex;align-items:center;gap:12px;margin:18px 0 30px;color:var(--mute);font-size:15px}
+  .by b{color:var(--ink);display:block;font-weight:700}
+  .by .av{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--card);border:1.5px solid var(--ice)}
+  .tl{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+  .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--ice),var(--line))}
+  .tl>li{position:relative;padding-bottom:34px}
+  .tl>li::before{content:"";position:absolute;left:-25px;top:6px;width:14px;height:14px;transform:rotate(45deg);background:var(--bg);border:2px solid var(--ice)}
+  .tl>li.low::before{border-color:var(--mute)}
+  .tl>li.top::before{background:var(--ice)}
+  .when{font-size:13px;color:var(--ice);font-weight:700;margin:0 0 2px}
+  .tl h3{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:23px;line-height:1.15;margin:0 0 8px}
+  .tl p{margin:0 0 10px;color:#cdd3e4}
+  .ph{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:16px;margin-top:6px;border:1px solid var(--line)}
+  .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+  .vids figure,.fig1{margin:0}
+  .vids video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+  .vids figcaption,.fig1 figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+  .fig1 .ph{max-height:520px}
+  .quote{margin:6px 0 30px;padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .quote p{margin:0;font-family:Marcellus,Georgia,serif;font-size:22px;line-height:1.3}
+  .goal{margin:0 0 26px;padding:20px;border-radius:18px;background:linear-gradient(135deg,rgba(223,248,255,.12),rgba(159,232,255,.04));border:1px solid rgba(159,232,255,.35)}
+  .goal p{margin:0}
+  .goal small{display:block;margin-top:10px;color:var(--mute);font-size:13px}
+  .cta{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 0 20px}
+  </style>
+  <section class="story" id="historia">
+    <h2>De un hostal en Constitución a vivir del e-commerce</h2>
+    <div class="by">
+      <img class="av" src="logo.png" alt="" onerror="this.style.display='none'">
+      <span><b>Camacho</b>CEO de Diamond Academy</span>
+    </div>
+
+    <ol class="tl">
+      <li class="low">
+        <p class="when">Junio 2025</p>
+        <h3>Me quedé sin nada</h3>
+        <p>Me separé después de muchísimos años de relación y todo se vino abajo. Me quedé sin trabajo y, sin poder pagar el alquiler, sin casa. Pasé una semana viviendo en la calle.</p>
+        <p>Mi mamá me rescató y me llevó a vivir con ella unas semanas, hasta que junté lo justo para mudarme.</p>
+        <img class="ph" src="1.jpg" alt="" loading="lazy" onerror="this.remove()">
+      </li>
+      <li class="low">
+        <p class="when">2025</p>
+        <h3>Un hostal en Constitución</h3>
+        <p>Me fui a un hostal en Constitución, en la zona más pesada de Buenos Aires en ese momento. Compartía la habitación con cuatro desconocidos.</p>
+        <p>Aun así, salía todos los días impecable: bien vestido, con mi reloj y mi perfume. Sabía que eso iba a cambiar si le ponía constancia y disciplina. Muchas noches cenaba un pancho con gaseosa porque no me alcanzaba para más.</p>
+        <div class="vids">
+          <figure><video src="hostal-habitacion.mp4" muted loop playsinline autoplay preload="metadata"></video><figcaption>La habitación que compartía</figcaption></figure>
+          <figure><video src="hostal-selfie.mp4" muted loop playsinline autoplay preload="metadata"></video><figcaption>Mis días en el hostal</figcaption></figure>
+        </div>
+      </li>
+      <li>
+        <p class="when">De 9 a 20 h</p>
+        <h3>Aprendí a vender</h3>
+        <p>Trabajaba en un concesionario vendiendo autos 0 km por planes de ahorro, solo a comisión y sin sueldo fijo. Llamaba entre 200 y 300 personas por día, y la mayoría me cortaba por desconfianza.</p>
+        <p>Me capacité con un mentor para vender y generar confianza, y empecé a crecer. Ahí aprendí la habilidad que hoy uso todos los días: vender.</p>
+        <figure class="fig1"><img class="ph" src="colectivo.jpg" alt="Camacho en el colectivo, camino al concesionario" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Camino al concesionario, desde el hostal</figcaption></figure>
+      </li>
+      <li class="low">
+        <p class="when">Las noches en el hostal</p>
+        <h3>Probé de todo, y perdí</h3>
+        <p>Cuando volvía del concesionario, le dedicaba el tiempo que hiciera falta a aprender un negocio. Hice trading y perdí muchísima plata. Pagué mentorías que no me sirvieron de nada.</p>
+      </li>
+      <li>
+        <p class="when">El descubrimiento</p>
+        <h3>Encontré el e-commerce</h3>
+        <p>Descubrí que podía vender productos físicos online, con una tienda propia y campañas publicitarias en Meta. Empecé a estudiar Meta Ads, y ahí todo empezó a cambiar.</p>
+        <img class="ph" src="4.jpg" alt="" loading="lazy" onerror="this.remove()">
+      </li>
+      <li class="low">
+        <p class="when">Principios de 2026</p>
+        <h3>Me estafaron y abandoné</h3>
+        <p>Pagué una mentoría de USD 2.200 a alguien que parecía saber de e-commerce, y me estafó. Me desmotivé, dejé todo y volví a los planes de ahorro, ya alquilando un monoambiente chiquito en Montserrat.</p>
+      </li>
+      <li class="top">
+        <p class="when">Mitad de 2026</p>
+        <h3>Volví, y esta vez funcionó</h3>
+        <p>Decidí intentarlo otra vez, con un mentor que de verdad me enseñó a trabajar con campañas en Meta y a vender productos online. Empecé a generar mis primeros pesos con el e-commerce y me mudé a un dos ambientes en Puerto Madero.</p>
+        <img class="ph" src="5.jpg" alt="" loading="lazy" onerror="this.remove()">
+      </li>
+      <li class="low">
+        <p class="when">Unos meses después</p>
+        <h3>Otra caída</h3>
+        <p>Al querer mudarme a un departamento mejor, me estafaron más de USD 3.500 y quedé en cero otra vez. Volví a vender planes a comisión, junté de nuevo para invertir en stock y, con el acompañamiento de mi mentoría, volví a levantar mis tiendas.</p>
+      </li>
+      <li class="top">
+        <p class="when">Hoy</p>
+        <h3>Vivo del e-commerce</h3>
+        <p>Me volví a mudar, tuve a mi bebé, que hoy tiene 3 meses, y el e-commerce es mi negocio principal. No soy millonario, pero cubro mis gastos, me doy mis gustos y tengo la vida que hace unos años no tenía. Y voy por mucho más.</p>
+        <img class="ph" src="6.jpg" alt="" loading="lazy" onerror="this.remove()">
+      </li>
+    </ol>
+
+    <div class="quote"><p>“Caí varias veces. Lo que me sacó adelante fue la constancia, la disciplina y aprender de alguien que de verdad sabía.”</p></div>
+
+    <h3 class="tl-h" style="font-family:Marcellus,Georgia,serif;font-weight:400;font-size:26px;margin:0 0 10px">Por qué creé Diamond Academy</h3>
+    <p style="color:#cdd3e4;margin:0 0 18px">Con el apoyo que recibí en redes armé mi propia academia. Ahí enseño todo lo que aprendí en este recorrido, con mis altas y mis bajas, de forma práctica, para que empieces con un camino claro y sin caer en las estafas que caí yo. Hoy ya tengo alumnos estudiando conmigo.</p>
+    <div class="goal">
+      <p><strong>El objetivo del programa:</strong> que una persona sin experiencia llegue a su primer $1.000.000 de ganancia en 30 días.</p>
+      <small>Es un objetivo, no una garantía de ingresos: los resultados dependen del trabajo, el tiempo y la inversión de cada persona.</small>
+    </div>
+
+    <div class="cta">
+      <button class="btn go" type="button">Quiero postularme</button>
+      <small style="color:var(--mute)">Te lleva 2 minutos</small>
+    </div>
+  </section>
+  </div>
+
+  <!-- Formulario por pasos -->
+  <style>
+  .form{flex:1;display:flex;flex-direction:column;padding-top:22px}
+  .bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ice2),var(--ice));transition:width .35s}
+  .count{color:var(--mute);font-size:14px;margin:10px 0 0}
+  .step{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:26px 0;animation:in .35s ease}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .step h2{font-size:clamp(26px,6vw,34px)}
+  .help{margin:-6px 0 0;color:var(--mute)}
+  .field{display:grid;gap:6px}
+  .field label{font-weight:600;font-size:15px}
+  input,select,textarea{width:100%;min-height:52px;padding:12px 16px;font-size:17px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px}
+  textarea{min-height:130px;resize:vertical}
+  select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  .row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px}
+  .opts{display:grid;gap:10px}
+  .opt{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 16px;text-align:left;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-size:16px}
+  .opt::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--mute)}
+  .opt[aria-pressed=true]{border-color:var(--ice);background:rgba(159,232,255,.08)}
+  .opt[aria-pressed=true]::before{border-color:var(--ice);background:radial-gradient(circle,var(--ice) 45%,transparent 50%)}
+  .check{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--mute);cursor:pointer}
+  .check input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:#9fe8ff}
+  .err{color:var(--err);font-size:14px;min-height:20px;margin:0}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:8px}
+  .hp{position:absolute;left:-9999px}
+  @media(max-width:420px){.row{grid-template-columns:1fr}}
+  </style>
+  <form id="form" class="form hidden" novalidate>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="stage"></div>
+    <p class="err" id="err" role="alert"></p>
+    <div class="nav">
+      <button class="ghost" id="back" type="button">← Atrás</button>
+      <button class="btn" id="next" type="submit">Siguiente</button>
+    </div>
+    <input class="hp" type="text" id="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  </form>
+
+  <!-- Confirmación -->
+  <style>
+  .done{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:18px;padding:30px 0}
+  .done h2{font-size:clamp(30px,7vw,42px)}
+  .done p{margin:0;color:var(--mute);max-width:420px}
+  </style>
+  <section id="done" class="done hidden" aria-live="polite">
+    <svg viewBox="0 0 64 64" width="84" height="84" aria-hidden="true"><path d="M14 22 24 10h16l10 12-18 32z" fill="#9fe8ff"/><path d="M14 22h36L32 54z" fill="#5fc6e6"/><path d="M24 10 32 22 40 10z" fill="#dff8ff"/></svg>
+    <h2 id="doneTitle">¡Postulación recibida!</h2>
+    <p>Gracias por postularte. Revisamos cada postulación a mano y, si tu perfil encaja, te contactamos en los próximos días por WhatsApp o por mail.</p>
+  </section>
+</div>
+
+<script>
+{
+  // Mail donde llegan las postulaciones (FormSubmit). Cambialo acá si usás otro.
+  const EMAIL = "camachomaxi111@gmail.com";
+
+  const PROVINCIAS = ["Buenos Aires","CABA","Catamarca","Chaco","Chubut","Córdoba","Corrientes","Entre Ríos","Formosa","Jujuy","La Pampa","La Rioja","Mendoza","Misiones","Neuquén","Río Negro","Salta","San Juan","San Luis","Santa Cruz","Santa Fe","Santiago del Estero","Tierra del Fuego","Tucumán","Otro país"];
+
+  const steps = [
+    {id:"nombre", title:"¿Cómo te llamás?", type:"text", label:"Nombre y apellido", auto:"name", req:"Escribí tu nombre y apellido."},
+    {id:"whatsapp", title:"¿A qué WhatsApp te escribimos?", help:"Con código de área, sin 0 ni 15. Ej: 11 2345 6789", type:"tel", label:"WhatsApp", auto:"tel", req:"Necesitamos tu WhatsApp para contactarte.", check:v=>v.replace(/\D/g,"").length>=8 || "Revisá el número: parece incompleto."},
+    {id:"email", title:"¿Y tu mail?", type:"email", label:"Email", auto:"email", req:"Escribí tu mail.", check:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || "Ese mail no parece válido."},
+    {id:"ubicacion", title:"Contanos un poco de vos", type:"place"},
+    {id:"experiencia", title:"¿Vendiste online alguna vez?", type:"opts", opts:[["Nunca, arranco de cero",1],["Algo, vendí por redes o Marketplace",2],["Sí, ya vendo en Mercado Libre o una tienda",3]]},
+    {id:"horas", title:"¿Cuánto tiempo le podés dedicar por día?", type:"opts", opts:[["Menos de 1 hora",0],["De 1 a 3 horas",1],["De 3 a 6 horas",2],["Todo el día",3]]},
+    {id:"objetivo", title:"¿Qué querés lograr?", type:"opts", opts:[["Un ingreso extra",1],["Tener mi propia marca",2],["Vivir de esto",3]]},
+    {id:"capital", title:"¿Tenés un capital para arrancar?", help:"Para la formación y tus primeros productos.", type:"opts", opts:[["Todavía no",0],["Hasta USD 200",1],["Entre USD 200 y 500",2],["Más de USD 500",3]]},
+    {id:"motivo", title:"¿Por qué querés entrar a Diamond Academy?", help:"Contalo con tus palabras. Es lo que más miramos.", type:"area", label:"Tu respuesta", req:"Contanos aunque sea en una línea."},
+    {id:"consentimiento", title:"Último paso", type:"consent"}
+  ];
+
+  const data = {};
+  let i = 0;
+  const $ = id => document.getElementById(id);
+  const stage = $("stage"), err = $("err");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  function render(){
+    const s = steps[i];
+    err.textContent = "";
+    $("bar").style.width = Math.round(i / steps.length * 100) + "%";
+    $("count").textContent = "Pregunta " + (i + 1) + " de " + steps.length;
+    $("back").style.visibility = i ? "visible" : "hidden";
+    $("next").textContent = i === steps.length - 1 ? "Enviar postulación" : "Siguiente";
+    let body = "";
+    if (["text","tel","email"].includes(s.type)) {
+      body = `<div class="field"><label for="f">${s.label}</label><input id="f" type="${s.type}" autocomplete="${s.auto}" value="${esc(data[s.id] || "")}"${s.type==="tel"?' inputmode="tel"':""}></div>`;
+    } else if (s.type === "area") {
+      body = `<div class="field"><label for="f">${s.label}</label><textarea id="f" maxlength="1200">${esc(data[s.id] || "")}</textarea></div>`;
+    } else if (s.type === "place") {
+      const opts = PROVINCIAS.map(p => `<option${data.provincia===p?" selected":""}>${p}</option>`).join("");
+      body = `<div class="row"><div class="field"><label for="prov">Provincia</label><select id="prov"><option value="">Elegí</option>${opts}</select></div><div class="field"><label for="edad">Edad</label><input id="edad" type="number" inputmode="numeric" min="16" max="99" value="${esc(data.edad || "")}"></div></div>`;
+    } else if (s.type === "opts") {
+      body = `<div class="opts" role="group" aria-label="${esc(s.title)}">` + s.opts.map((o,k) => `<button type="button" class="opt" data-k="${k}" aria-pressed="${data[s.id]===o[0]}">${o[0]}</button>`).join("") + `</div>`;
+    } else if (s.type === "consent") {
+      body = `<label class="check"><input id="ok" type="checkbox"${data.ok?" checked":""}><span>Acepto que Diamond Academy use mis datos solo para contactarme por mi postulación.</span></label>`;
+    }
+    stage.innerHTML = `<div class="step"><h2>${s.title}</h2>${s.help?`<p class="help">${s.help}</p>`:""}${body}</div>`;
+    stage.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => {
+      data[s.id] = s.opts[+b.dataset.k][0];
+      data[s.id + "_pts"] = s.opts[+b.dataset.k][1];
+      stage.querySelectorAll(".opt").forEach(x => x.setAttribute("aria-pressed", x === b));
+      setTimeout(next, 220);
+    }));
+    const f = stage.querySelector("input,textarea,select,.opt");
+    if (f && i) f.focus({preventScroll:true});
+  }
+
+  function save(){
+    const s = steps[i];
+    if (["text","tel","email","area"].includes(s.type)) {
+      const v = $("f").value.trim();
+      if (!v) return s.req;
+      if (s.check) { const r = s.check(v); if (r !== true) return r; }
+      data[s.id] = v;
+    } else if (s.type === "place") {
+      const p = $("prov").value, e = +$("edad").value;
+      if (!p) return "Elegí tu provincia.";
+      if (!e || e < 16 || e > 99) return "Escribí tu edad.";
+      data.provincia = p; data.edad = e;
+    } else if (s.type === "opts") {
+      if (!data[s.id]) return "Elegí una opción.";
+    } else if (s.type === "consent") {
+      data.ok = $("ok").checked;
+      if (!data.ok) return "Para enviar necesitamos que aceptes.";
+    }
+    return true;
+  }
+
+  function score(){
+    let p = (data.experiencia_pts||0) + (data.horas_pts||0) + (data.objetivo_pts||0) + (data.capital_pts||0);
+    if ((data.motivo||"").length > 60) p += 1;
+    return p >= 9 ? "🔥 Caliente" : p >= 5 ? "🟡 Tibio" : "❄️ Frío";
+  }
+
+  async function send(){
+    if ($("honey").value) { finish(); return; }
+    const nivel = score();
+    const btn = $("next");
+    btn.disabled = true; btn.textContent = "Enviando…";
+    const payload = {
+      _subject: nivel + " · Nueva postulación: " + data.nombre,
+      _template: "table",
+      _captcha: "false",
+      "Nivel": nivel,
+      "Nombre": data.nombre,
+      "WhatsApp": data.whatsapp,
+      "Email": data.email,
+      "Provincia": data.provincia,
+      "Edad": data.edad,
+      "¿Vendió online?": data.experiencia,
+      "Tiempo por día": data.horas,
+      "Objetivo": data.objetivo,
+      "Capital": data.capital,
+      "Por qué quiere entrar": data.motivo,
+      "Fecha": new Date().toLocaleString("es-AR")
+    };
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/" + EMAIL, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body: JSON.stringify(payload)});
+      if (!r.ok) throw new Error("http");
+      finish();
+    } catch (e) {
+      btn.disabled = false; btn.textContent = "Reintentar envío";
+      err.textContent = "No se pudo enviar. Revisá tu conexión y tocá Reintentar.";
+    }
+  }
+
+  function finish(){
+    $("form").classList.add("hidden");
+    $("done").classList.remove("hidden");
+    const first = (data.nombre || "").split(" ")[0];
+    $("doneTitle").textContent = first ? "¡Listo, " + first + "!" : "¡Postulación recibida!";
+    window.scrollTo(0,0);
+  }
+
+  function next(){
+    const r = save();
+    if (r !== true) { err.textContent = r; return; }
+    if (i < steps.length - 1) { i++; render(); } else { send(); }
+  }
+
+  document.querySelectorAll(".go").forEach(b => b.addEventListener("click", () => {
+    $("intro").classList.add("hidden");
+    $("form").classList.remove("hidden");
+    window.scrollTo(0,0);
+    render();
+  }));
+  $("form").addEventListener("submit", e => { e.preventDefault(); if (!$("next").disabled) next(); });
+  $("back").addEventListener("click", () => { if (i) { i--; render(); } });
+}
+</script>
+</body>
+</html>
